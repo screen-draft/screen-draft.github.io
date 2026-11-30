@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<title>잎결 운영 관리자 화면 시안</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#home" aria-label="잎결 운영 관리자 첫 화면">
+    <span class="logo-mk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l8-8"/></svg></span>
+    <b>잎결</b><i class="logo-bar"></i><small>운영 관리자</small>
+  </a>
+  <span class="ctx">은잔골 · 2026-11-30(월) 10:20 기준</span>
+  <div class="roles" role="group" aria-label="보는 역할">
+    <span class="roles-t">보는 역할</span>
+    <button type="button" data-act="role" data-id="staff">운영진</button>
+    <button type="button" data-act="role" data-id="owner">대표(최고 관리자)</button>
+  </div>
+</header>
+<div class="intro">
+  <p>로컬 브랜드 회원제 홈페이지에서 운영진이 매일 쓰는 관리자 화면과, 서버가 지키는 권한·결제·정원 규칙을 직접 눌러 확인하는 시안입니다.</p>
+  <p>회원·주문·금액은 예시이며 결제 대행사·알림톡·문자는 실제로 호출하지 않습니다. 권한 시험 결과도 동작 방식을 보여 주는 예시입니다.</p>
+</div>
+<div class="layout">
+  <nav class="side" id="nav" aria-label="관리자 메뉴"></nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<footer class="foot">이 화면의 회원·주문·금액·지명·상호는 시연용 예시 데이터입니다. 결제·알림은 실제로 호출하지 않으며, 새로고침하면 처음 상태로 돌아갑니다.</footer>
+<aside class="guide" id="guide" aria-label="시연 안내"></aside>
+<div class="modal-wrap" id="modal" hidden></div>
+<div class="busy" id="busy" role="status" aria-live="polite" hidden><span class="spin"></span><span id="busyT">처리 중...</span></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
