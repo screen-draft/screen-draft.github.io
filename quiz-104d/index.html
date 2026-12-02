@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<title>먹줄 국어 | 내신 문항 검토실</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#input" aria-label="먹줄 국어 첫 화면">
+    <span class="mark" aria-hidden="true"><i></i></span>
+    <b>먹줄 국어</b><span class="sub">내신 문항 검토실</span>
+  </a>
+  <div class="who">김○○ 원장<span class="hide-m"> · 6명 사용</span></div>
+</header>
+<nav id="nav" aria-label="주 메뉴"></nav>
+<main id="main">
+  <div class="intro">
+    <p>만들어진 변형 문제가 어떻게 걸러지는지(다른 AI의 풀이, 선지별 근거, 다시 만든 이력, 원장의 채택·제외)를 눌러서 확인하는 화면입니다.</p>
+    <p>지문·문항·수치는 시안용으로 새로 쓴 예시이며, 실제 AI를 호출하지 않습니다.</p>
+  </div>
+  <div id="view"></div>
+</main>
+<aside id="guide" aria-label="시연 안내"></aside>
+<div class="foot">시연용 예시 데이터입니다. 지문은 시안을 위해 새로 쓴 글이고, 검사 결과는 동작 방식을 보여 주려고 미리 준비한 값입니다.</div>
+<div id="busy" hidden role="status" aria-live="polite"><div class="bx"><span class="spin" aria-hidden="true"></span><span id="busyText">처리 중...</span></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div class="measure" id="measure" aria-hidden="true"></div>
+<script src="app.js"></script>
+</body>
+</html>
