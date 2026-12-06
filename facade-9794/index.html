@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<title>벽살핌 | 외벽 분석·로봇 관제 (시안)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#/analysis" aria-label="벽살핌 첫 화면">
+    <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="1.5" y="1.5" width="25" height="25" fill="#1D4ED8"/><path d="M1.5 10h25M1.5 18.5h25M10 1.5v25M18.5 1.5v25" stroke="#fff" stroke-width="1.6"/><path d="M19.5 19.5h6v6h-6z" fill="#fff"/></svg>
+    <b>벽살핌</b><span class="sub">외벽 분석·로봇 관제</span>
+  </a>
+  <div class="ctl">
+    <div class="seg roles" role="group" aria-label="보는 역할">
+      <span class="lab">보는 역할</span>
+      <button data-act="role" data-id="admin">관리자</button>
+      <button data-act="role" data-id="field">현장 담당자</button>
+    </div>
+    <div class="seg target" role="group" aria-label="연결 대상">
+      <span class="lab">연결 대상</span>
+      <button data-act="target" data-id="mock">모의 서버</button>
+      <button data-act="target" data-id="engine">분석 엔진(시험)</button>
+    </div>
+  </div>
+</header>
+<nav id="nav" class="nav" aria-label="메뉴"></nav>
+<main id="main">
+  <div class="intro">
+    <p><b>엔진 없이도 API 명세대로 응답하는 모의 서버로 업로드부터 견적까지 도는 외벽 분석·로봇 관제 대시보드 시안입니다.</b></p>
+    <p>외벽 이미지·탐지 결과·로봇·수치는 모두 예시이며, 실제 AI 분석 결과가 아닙니다.</p>
+  </div>
+  <div id="strip"></div>
+  <div id="view"></div>
+</main>
+<aside id="guide" class="guide"></aside>
+<div id="busy" class="busy" hidden><span class="spin"></span><span id="busyMsg">처리 중...</span></div>
+<div id="toast" class="toast" hidden></div>
+<footer class="foot">시연용 예시 데이터입니다. 건물·로봇·인물·금액은 모두 가상이며 실제 분석 엔진과 연결되어 있지 않습니다.</footer>
+<script src="app.js"></script>
+</body>
+</html>
